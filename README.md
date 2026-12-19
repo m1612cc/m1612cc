@@ -36,7 +36,6 @@ He trabajado en remoto para una empresa chilena en tres productos en producción
 ### 📫 Contacto
 
 - ✉️ marcochil16cc@gmail.com
-- 💬 Telegram: @maot_01
 
 ---
 <sub>🇬🇧 Full-stack developer (.NET · Django · Angular · Flutter) from Havana, Cuba. Open to remote roles.</sub>
